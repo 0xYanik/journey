@@ -2,3 +2,7 @@
 
 (gdb) set logging enabled on -------> now all my logs inside gdb are stored in that file to view them later 
 (gdb) set logging enabled off --------> after we done working we need to desable it or the file will become larger and larger 
+
+
+we use 'print' to print register's content
+we use 'set' to load content to a register
