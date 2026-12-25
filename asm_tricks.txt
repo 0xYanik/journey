@@ -15,3 +15,8 @@
           but cmp hello,hi     WILL cCRAsh
 
    bsr ax,value    ;loads the most significant bit number position into bsr (bits ) to convert it to bytes divide by shr ax,3 and we add 1 
+
+
+   open -> syscall  when called, it returns a file descriptor of the file.    we know that fd:0,fd:1,fd:2 are reserved. so it will return an fd>2 and then pass it into 
+           rdi if we want to write or read.
+           
