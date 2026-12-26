@@ -20,3 +20,6 @@
    open -> syscall  when called, it returns a file descriptor of the file.    we know that fd:0,fd:1,fd:2 are reserved. so it will return an fd>2 and then pass it into 
            rdi if we want to write or read.
            
+
+
+   shared library    file.so => we can write function in independent  files with .so format to call them from another file.(a file .s can be converted to a shared library .so in the linking stage)
